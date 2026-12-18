@@ -1,4 +1,18 @@
 module.exports = {
+  '/ai': [
+    {
+      text: 'AI',
+      items: [
+        {
+          text: 'AI教程',
+          collapsed: true,
+          items: [
+
+          ]
+        }
+      ]
+    }
+  ],
   '/frontend': [
     {
       text: 'Frontend',

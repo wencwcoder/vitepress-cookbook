@@ -1,6 +1,7 @@
 module.exports = [
   { text: 'Home', link: '/' },
   { text: 'Guide', link: '/guide' },
+  { text: 'AI', link: '/ai/' },
   {
     text: 'Summary',
     items: [
