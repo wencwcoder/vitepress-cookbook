@@ -82,11 +82,38 @@ cnpm –v
 
 配置
 
-```markdown
-1. 基本配置
+```bash
+# 首次安装必配（身份）
+git config --global user.name "wencwcoder"
+git config --global user.email "1748994690@qq.com"
+
+# 查看全局配置
+git config --global --list
+# 删除某项
+git config --global --unset user.name
+# 换行符处理
+git config --global core.autocrlf input
+# 文件名大小写敏感（Windows/macOS 默认不敏感，Linux 敏感）
+git config --global core.ignorecase false
 ```
 
-提交规范
+代码提交类型
+
+| type       | 含义                         |
+| :--------- | :--------------------------- |
+| `feat`     | 新功能                       |
+| `fix`      | 修复 bug                     |
+| `docs`     | 文档变更                     |
+| `style`    | 代码格式调整，不影响逻辑     |
+| `refactor` | 重构，不是新功能也不是修 bug |
+| `perf`     | 性能优化                     |
+| `test`     | 测试相关                     |
+| `build`    | 构建系统或依赖变更           |
+| `ci`       | CI/CD 配置变更               |
+| `chore`    | 杂项，不属于以上类型         |
+| `revert`   | 回滚提交                     |
+
+示例：docs(readme): 补充本地启动说明
 
 
 
